@@ -1,0 +1,102 @@
+h1{
+    padding: 20px;
+    border: 20px solid green;
+    margin: 90px;
+
+}
+img{
+    /* height: 500px; */
+    /* width: 500px; */
+    /* border-radius: 500px; */
+    /* padding: 50px; */
+    /* background-color: aquamarine ; */
+
+}
+@media (min-width: 1024px){
+    img{
+        height: 500px;
+        width: 500px;
+        background-color: rgb(38, 0, 255) ;
+        padding: 100px;
+    }
+}
+video{
+    height: auto;
+    width: 100%;
+    border-radius: 10px;
+    /* background-color: rgb(0, 0, 0); */
+}
+/* .imgvideo{ */
+    /* background-color: brown; */
+    /* padding: 50px; */
+/* } */
+#p1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: xx-large;
+    font-style: inherit;
+}
+#p2{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: x-large;
+
+}
+nav{
+    display: flex;
+    gap: 30px;
+    color: rgb(255, 0, 0);
+
+}
+ol{
+    list-style-type: upper-roman;
+
+}
+ul{
+    list-style-type: decimal-leading-zero;
+}
+table,td,th{
+    border: 1px solid black;
+    border-collapse: collapse;
+
+}
+th{
+    background-color: blue;
+}
+td{
+    background-color: rgb(117, 31, 129);
+}
+button{
+    background-color: red;
+    border-radius: 10px;
+}
+button:hover{
+    background-color: green;
+    cursor: pointer;
+}
+h1:hover{
+    background-color: brown;
+}
+form{
+    height: 300px;
+    width: 300px;
+    background-color: rgb(170, 192, 24);
+    padding: 50px;
+    margin: auto;
+
+}
+.grid{
+    display: grid;
+    grid-template-rows: 33% 33% 33%;
+    width: 100%;
+}
+#one,#two,#three{
+    grid-row: 1/2;
+    background-color: blanchedalmond;
+}
+#four,#five,#six{
+    grid-row: 2/3;
+    background-color: rgb(26, 151, 151);
+}
+.Festival{
+    display: grid;
+    grid-template-columns:  50% 50%;
+}
